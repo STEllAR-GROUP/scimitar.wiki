@@ -22,10 +22,10 @@ and add to it to meet your needs.
   `switch <locality id>`
 
 ## Commands
-* local
-* local <job_id>
-* local ls
-* remote <host>
-* remote <host> <job_id>
-* remote <host> ls
-* pids [<host>:]<pid>[ [<host>:]<pid>...]
+* `local`
+* `local <job_id>`
+* `local ls`
+* `remote <host>`
+* `remote <host> <job_id>`
+* `remote <host> ls`
+* `pids [<host>:]<pid>[ [<host>:]<pid>...]`
