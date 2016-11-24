@@ -28,4 +28,5 @@ and add to it to meet your needs.
 * `remote <host>`
 * `remote <host> <job_id>`
 * `remote <host> ls`
-* `pids [<host>:]<pid>[ [<host>:]<pid>...]`
+* `attach [<host>:]<pid>[ [<host>:]<pid>...]`
+* `quit`
