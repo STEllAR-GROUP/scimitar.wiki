@@ -20,13 +20,3 @@ and add to it to meet your needs.
 * Start a session by `remote <host> <scheduler job id>`
 * Once you're connected you can switch between localities by using the command
   `switch <locality id>`
-
-## Commands
-* `local`
-* `local <job_id>`
-* `local ls`
-* `remote <host>`
-* `remote <host> <job_id>`
-* `remote <host> ls`
-* `attach [<host>:]<pid>[ [<host>:]<pid>...]`
-* `quit`
