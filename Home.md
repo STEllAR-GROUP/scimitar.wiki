@@ -15,8 +15,8 @@ every time it is launched and save time Scimitar uses the file
 it to meet your needs.
 
 ### Running
-* Schedule a job to run your application. Ensure mpirun starts.
+* Make sure your application is running and mpirun has started.
 * Run `scimitar.py` on your machine
-* Start a session by `remote <host> <scheduler job id>`
+* Start a session by `job <scheduler_job_id>`
 * Once you're connected you can switch between localities by using the command
   `switch <session_id>`
