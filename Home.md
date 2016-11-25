@@ -19,4 +19,4 @@ it to meet your needs.
 * Run `scimitar.py` on your machine
 * Start a session by `remote <host> <scheduler job id>`
 * Once you're connected you can switch between localities by using the command
-  `switch <locality id>`
+  `switch <session_id>`
