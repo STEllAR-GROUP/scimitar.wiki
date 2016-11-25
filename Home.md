@@ -11,8 +11,8 @@
 ### Configuration
 In order to prevent having to enter the debugging environment configurations
 every time it is launched and save time Scimitar uses the file
-`utils/config.py` to retrieve the configurations of a cluster. You may modify
-and add to it to meet your needs.
+`config.py` to retrieve the configurations of clusters. You may modify
+it to meet your needs.
 
 ### Running
 * Schedule a job to run your application. Ensure mpirun starts.
