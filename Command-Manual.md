@@ -13,9 +13,8 @@
 
 ### Debugging on remote machines
 
-* `hop <host>` Add a hop to the connection
+* `hop[ <host>]` Add a hop to the connection. Displays the sequence of hops if called without arguments
 * `unhop` Remove the last hop from the connection
-* `hops` Display all hops
 
 ### Quit
 
@@ -26,9 +25,10 @@
 ## Localities
 
 * `ls` Display all processes
-* `switch <session_id>` Switch the current session to <session_id> 
+* `select all | none | <session id>[ <session id>[ ...]]` Command from now on will only affect the provided sessions.
+* `history[ <index:1>]` Display the results for currently selected sessions at the provided index
 
-# Exit
+## Exit
 
 * `end` End current debugging session
 * `quit` Exit
