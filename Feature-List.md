@@ -8,6 +8,6 @@ Bundle GDB | <ul><li>[ ] </li></ul>
 Graphical User Interface | <ul><li>[ ]  </li></ul>
 Query Performance Counters | <ul><li>[ ]  </li></ul>
 Query HPX Namespaces | <ul><li>[ ] Primary Namespace</li><li>[ ] Component Namespace</li><li>[ ] Symbolic Namespace</li><li>[ ] Locality Namespace</li></ul>
-Track bookmarks | <ul><li>[ ]  </li></ul>
-Track threads | <ul><li>[ ]  </li></ul>
+Track Breakpoints | <ul><li>[ ]  </li></ul>
+Track Threads | <ul><li>[ ]  </li></ul>
 HPX Threads | <ul><li>[ ]  </li></ul>
