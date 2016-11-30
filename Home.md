@@ -1,5 +1,5 @@
 # Scimitar
-![Ye Distributed Debugger](../scimitar.png)
+![Ye Distributed Debugger](scimitar.png)
 
 ### Prerequisites
 * Software:
