@@ -1,7 +1,7 @@
 Feature | Status
 --- | ---
 HPX Pretty Printers | <ul><li>[x] </li></ul>
-Batch Scheduling Systems Support | <ul><li>[x] SLURM</li><li>[ ] PBS </li></ul>
+Batch Scheduling Systems Support | <ul><li>[x] SLURM</li><li>[x] PBS </li></ul>
 SSH Options | <ul><li>[ ] </li></ul>
 Deploy Scripts | <ul><li>[ ] </li></ul>
 Bundle GDB | <ul><li>[ ] </li></ul>
