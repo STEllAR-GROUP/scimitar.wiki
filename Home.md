@@ -1,5 +1,5 @@
 # Scimitar
-![Ye Distributed Debugger](scimitar.png)
+![Ye Distributed Debugger](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/scimitar.png)
 
 ### Prerequisites
 * Software:
