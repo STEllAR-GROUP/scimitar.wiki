@@ -1,7 +1,7 @@
 Feature | Status
 --- | ---
 HPX Pretty Printers | <ul><li>[x] </li></ul>
-Launch | <ul><li>[x] Manual Attach</li><li>[ ] Manual Launch</li><li>[x] Attach to Scheduler Job via Id</li><li>[ ] Launch via Scheduler</li><li>[ ] Launch but Attach On Message</li></ul>
+Launch | <ul><li>[x] Manual Attach</li><li>[ ] Manual Launch</li><li>[x] Attach to Scheduler Job via Id</li><li>[ ] Launch via Scheduler</li><li>[ ] Launch but Attach On Message</li><li>[ ] Core Dumps</li></ul>
 Batch Scheduling Systems Support | <ul><li>[x] SLURM</li><li>[x] PBS </li></ul>
 SSH Options | <ul><li>[x] Nested Connections </li><li>[ ] Multiplexing<li>[ ] Port Forwarding (Nested Connections)</li><li>[ ] User Options</li></ul>
 Deploy Scripts | <ul><li>[ ] </li></ul>
@@ -12,4 +12,3 @@ Query HPX Namespaces | <ul><li>[ ] Primary Namespace</li><li>[ ] Component Names
 HPX Localities | <ul><li>[x] Switch Between Localities</li></ul>
 HPX Threads | <ul><li>[ ]  </li></ul>
 Bookkeeping | <ul><li>[ ]  Breakpoints</li><li>[ ] Threads</li><li>[ ] HPX Threads</li><li>[ ]  Localities</li></ul>
-Core Dumps | <ul><li>[ ]  </li></ul>
