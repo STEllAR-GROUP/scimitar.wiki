@@ -1,8 +1,8 @@
 * The scripts are in the
   [`tools`] directory.
 * To import the printers:
-    * If you know GDB is set up to perform [auto-loading] simply copy `auto-load` and
-      `python` directories to the appropriate locations.
+    * If you know GDB is set up to perform [auto-loading] simply copy [`auto-load`] and
+      [`python`] directories to the appropriate locations.
     * Alternatively, make sure the path to [`auto-load`] and [`python`] directories are included in your Python environment's [`sys.path`]
         * Make sure you are adding the directories to the same [Python installation GDB is using][gdb-python].
         * One way to add directories to `sys.path` is by running `python sys.path.append('PATH_TO_DIR')` for each directories.
