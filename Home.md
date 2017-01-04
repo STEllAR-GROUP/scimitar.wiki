@@ -20,3 +20,8 @@ it to meet your needs.
 * Start a session by `job <scheduler_job_id>`
 * Once you're connected you can switch between localities by using the command
   `switch <session_id>`
+
+> Scimitar is powered by:
+>
+> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/python-logo@2x.png" alt="Python" width="200">
+> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/gdb-logo-touched.png" alt="GNU Debugger (GDB)" width="200">
