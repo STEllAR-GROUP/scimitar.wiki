@@ -24,4 +24,4 @@ it to meet your needs.
 > Scimitar is powered by:
 >
 > <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/python.png" alt="Python">
-> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/gdb-touched.png" alt="GNU Debugger (GDB)">
+> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/gdb/logo/touched.png" alt="GNU Debugger (GDB)">
