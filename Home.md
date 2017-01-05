@@ -1,5 +1,5 @@
 # Scimitar
-![Ye Distributed Debugger](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/scimitar.png)
+![Ye Distributed Debugger](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/assets/scimitar.png)
 
 ### Prerequisites
 * Software:
@@ -23,5 +23,5 @@ it to meet your needs.
 
 > Scimitar is powered by:
 >
-> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/python.png" alt="Python">
-> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/logos/gdb/logo/touched.png" alt="GNU Debugger (GDB)">
+> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/assets/python.png" alt="Python">
+> <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/scimitar/assets/gdb/logo-touched.png" alt="GNU Debugger (GDB)">
