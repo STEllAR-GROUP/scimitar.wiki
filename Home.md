@@ -16,7 +16,7 @@ it to meet your needs.
 
 ### Running
 * Make sure your application is running and mpirun has started.
-* Run `scimitar.py` on your machine
+* Run `scimitar` on your machine (or `python -m scimitar`)
 * Start a session by `job <scheduler_job_id>`
 * Once you're connected you can switch between localities by using the command
   `switch <session_id>`
