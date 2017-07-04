@@ -7,6 +7,7 @@
   * GDB 7.1
 * Python Modules
   * pexpect
+  * prompt_toolkit
 
 ### Configuration
 In order to prevent having to enter the debugging environment configurations
